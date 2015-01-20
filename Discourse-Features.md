@@ -13,5 +13,3 @@ Express agreement, support, and highlight interesting posts with the prominent â
 - You can only *like* a post once.
 - You can only undo a *like* within 10 minutes after submitting the *like*. (default admin setting).
 - Likes affect [post rankings](#) (Top, external comments etc.)
-
-http://erlend-sh.github.io/images/feature-like-web.mp4
