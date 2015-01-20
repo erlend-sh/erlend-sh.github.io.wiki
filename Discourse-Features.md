@@ -4,7 +4,7 @@ A list of Discourse Features explained in greater detail.
 
 Express agreement, support, and highlight interesting posts with the prominent ❤ button on every post.
 
-[](http://erlend-sh.github.io/images/discourse-likes.png)
+![Discourse Likes](http://erlend-sh.github.io/images/discourse-likes.png)
 
 - All *likes* are public, visible in the liked post or a user's profile.
 - *Liking* a post will trigger a notification to the post's author (default user setting).
