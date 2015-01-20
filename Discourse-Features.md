@@ -4,6 +4,8 @@ A list of Discourse Features explained in greater detail.
 
 Express agreement, support, and highlight interesting posts with the prominent ‚ù§ button on every post.
 
+
+
 - All *likes* are public, visible in the liked post or a user's profile.
 - *Liking* a post will trigger a notification to the post's author (default user setting).
 - *Likes* can trigger [badges](#). Example: a post with 10 likes will grant the author a "Nice Post" badge (default admin setting).
@@ -11,3 +13,5 @@ Express agreement, support, and highlight interesting posts with the prominent ‚
 - You can only *like* a post once.
 - You can only undo a *like* within 10 minutes after submitting the *like*. (default admin setting).
 - Likes affect [post rankings](#) (Top, external comments etc.)
+
+http://erlend-sh.github.io/images/feature-like-web.mp4
